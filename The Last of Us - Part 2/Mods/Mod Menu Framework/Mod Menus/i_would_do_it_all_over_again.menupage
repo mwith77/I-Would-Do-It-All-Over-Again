@@ -1,0 +1,52 @@
+DefineMenuPage: [I WOULD DO IT ALL OVER AGAIN]
+ConfigurationFile: [I Would Do It All Over Again\i_would_do_it_all_over_again.ini]
+Content:	{
+				{	ItemType: [Control]
+					ControlTitle: [New Game+ From Any Save]
+					Section: [settings]
+					SettingName: [newGamePlusFromAnySave]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											NEW GAME+ can start from any save of the story, not only a completed one. The box at <b>START</b> offers the save loaded last, and <b>SELECT SAVE</b> lists every save of the story.
+											
+											When <b>OFF</b>, NEW GAME+ starts only from a completed save.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Encounter Select New Game]
+					Section: [settings]
+					SettingName: [encounterSelectNewGame]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											ENCOUNTER SELECT starts a new game from the encounter chosen, as CHAPTER SELECT does from a chapter: the story goes on past the encounter, and the start is saved as the current autosave.
+											
+											When <b>OFF</b>, ENCOUNTER SELECT runs as the game has it: the encounter is played on its own, nothing is saved, and quitting returns to the menu with the save held before.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Cinematic Select New Game]
+					Section: [settings]
+					SettingName: [cinematicSelectNewGame]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [1]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											CINEMATIC SELECT starts a new game from the cinematic chosen, as CHAPTER SELECT does from a chapter: the story goes on past the cinematic, and the start is saved as the current autosave.
+											
+											When <b>OFF</b>, CINEMATIC SELECT runs as the game has it: the cinematic is played on its own, nothing is saved, and the game goes back to the menu with the save held before.
+										]
+				}
+			}
